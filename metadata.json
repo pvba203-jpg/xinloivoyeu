@@ -1,0 +1,6 @@
+{
+  "name": "Trang Xin Lỗi Người Yêu",
+  "description": "Một trang web xin lỗi người yêu cực kỳ dễ thương và ngọt ngào với hiệu ứng trái tim, pháo hoa, thư xin lỗi và nhạc nền lãng mạn.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
